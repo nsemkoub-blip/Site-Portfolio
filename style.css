@@ -95,6 +95,12 @@ body{
         background-color: rgb(37, 72, 160);
         color: white;
     }
+
+    section a{
+        color: rgb(37, 72, 160);
+        font-weight: bold;
+    }
+
     img{
         max-width: 100%;
         height: auto;
